@@ -1,0 +1,5 @@
+{
+  "name": "Story Weaver",
+  "description": "An interactive storytelling app powered by Gemini. Provide a prompt to start a story, and then guide the narrative with your ideas. Gemini will weave your contributions into an evolving tale.",
+  "requestFramePermissions": []
+}
